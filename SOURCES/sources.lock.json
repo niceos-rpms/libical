@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libical-3.0.19.tar.gz",
+      "gost12": "fb7ebf86a2f728166f8be41ee4fac4e839104977e840988a08522a4972d42350",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libical-3.0.19.tar.gz",
+      "remote_url": "https://github.com/libical/libical/releases/download/v3.0.19/libical-3.0.19.tar.gz",
+      "sha256": "6a1e7f0f50a399cbad826bcc286ce10d7151f3df7cc103f641de15160523c73f",
+      "size": 973744,
+      "token": "https://github.com/libical/libical/releases/download/v3.0.19/libical-3.0.19.tar.gz",
+      "wanted": "libical-3.0.19.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libical",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.0.19-1",
+    "name": "libical",
+    "release": "1",
+    "version": "3.0.19"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libical.spec",
+    "gost12": "d41a02a995e40f767d74779f36f05a792fdfbb9289de03459a8c4f6376784b4c",
+    "preprocessed_sha256": "2e9a7c25c0687c5a6a6f69b0c37a2718f061650495708dd16b898690cf5d7709",
+    "sha256": "c008e31fb228350d43e7f620fd7c108d179abbcfdc7e326aa02838ca3edef1a7"
+  }
+}

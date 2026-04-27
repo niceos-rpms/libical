@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:libical:libical:*:*:*:*:*:*:*:*",
+      "reason": "github libical/libical"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cmake",
+      "doxygen, gtk-doc",
+      "glib-devel",
+      "icu",
+      "vala"
+    ],
+    "Provides": [
+      "libical-glib = 3.0.19-1",
+      "libical-glib-devel = 3.0.19-1"
+    ],
+    "Requires": [
+      "libical = 3.0.19-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libical@3.0.19-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "c165c2dcaf51e5dcdbe1f7bc56ede68eee00f9611facc237632a3ffaa3e68295",
+  "metadata_format": 2,
+  "package_dir": "libical",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libical.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libical-3.0.19.tar.gz",
+        "gost12": "fb7ebf86a2f728166f8be41ee4fac4e839104977e840988a08522a4972d42350",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libical-3.0.19.tar.gz",
+        "remote_url": "https://github.com/libical/libical/releases/download/v3.0.19/libical-3.0.19.tar.gz",
+        "sha256": "6a1e7f0f50a399cbad826bcc286ce10d7151f3df7cc103f641de15160523c73f",
+        "size": 973744,
+        "token": "https://github.com/libical/libical/releases/download/v3.0.19/libical-3.0.19.tar.gz",
+        "wanted": "libical-3.0.19.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.0.19-1",
+    "gost12": "d41a02a995e40f767d74779f36f05a792fdfbb9289de03459a8c4f6376784b4c",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "libical",
+    "preprocessed_sha256": "2e9a7c25c0687c5a6a6f69b0c37a2718f061650495708dd16b898690cf5d7709",
+    "release": "1",
+    "sha256": "c008e31fb228350d43e7f620fd7c108d179abbcfdc7e326aa02838ca3edef1a7",
+    "summary": "Library for working with iCalendar and vCard formats",
+    "url": "https://github.com/libical/libical",
+    "version": "3.0.19"
+  },
+  "upstream_hints": {
+    "github": [
+      "libical/libical"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/libical/libical"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libical",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libical"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.0.19-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c008e31fb228350d43e7f620fd7c108d179abbcfdc7e326aa02838ca3edef1a7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c165c2dcaf51e5dcdbe1f7bc56ede68eee00f9611facc237632a3ffaa3e68295"
+        }
+      ],
+      "purl": "pkg:rpm/libical@3.0.19-1",
+      "type": "library",
+      "version": "3.0.19-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6a1e7f0f50a399cbad826bcc286ce10d7151f3df7cc103f641de15160523c73f"
+        }
+      ],
+      "name": "libical-3.0.19.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/libical/libical/releases/download/v3.0.19/libical-3.0.19.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libical-3.0.19.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/libical/libical"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libical",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libical"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.0.19-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c008e31fb228350d43e7f620fd7c108d179abbcfdc7e326aa02838ca3edef1a7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c165c2dcaf51e5dcdbe1f7bc56ede68eee00f9611facc237632a3ffaa3e68295"
+        }
+      ],
+      "purl": "pkg:rpm/libical@3.0.19-1",
+      "type": "library",
+      "version": "3.0.19-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
